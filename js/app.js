@@ -1,10 +1,20 @@
 /* ==========================================================================
-   Dr. Tamer Ahmed Farrag — UI Controller (Bilingual, Theme, Filters)
+   Dr. Tamer Ahmed Farrag — UI Controller (UI/UX Pro Max)
+   Clean Bilingual (AR/EN), Theme Toggle (SVG Icons), Publication Filters
    ========================================================================== */
 
 (function () {
   const DATA = window.SITE_DATA;
   if (!DATA) return;
+
+  const EXTERNAL_SVG =
+    '<svg class="inline-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>';
+
+  const SUN_SVG =
+    '<circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>';
+
+  const MOON_SVG =
+    '<path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>';
 
   const state = {
     lang: localStorage.getItem("tf_lang") || "ar",
@@ -29,9 +39,12 @@
 
   function applyTheme() {
     document.documentElement.setAttribute("data-theme", state.theme);
+    const themeIcon = document.getElementById("themeIcon");
     const themeBtn = document.getElementById("themeToggle");
+    if (themeIcon) {
+      themeIcon.innerHTML = state.theme === "dark" ? SUN_SVG : MOON_SVG;
+    }
     if (themeBtn) {
-      themeBtn.textContent = state.theme === "dark" ? "☀️" : "🌙";
       themeBtn.setAttribute("aria-label", DATA.ui[state.lang].themeBtnAria);
     }
   }
@@ -44,8 +57,7 @@
     document.documentElement.dir = lang === "ar" ? "rtl" : "ltr";
 
     document.querySelectorAll("[data-i18n]").forEach((el) => {
-      const key = el.getAttribute("data-i18n");
-      const val = getNested(dict, key);
+      const val = getNested(dict, el.getAttribute("data-i18n"));
       if (val) el.textContent = val;
     });
 
@@ -69,64 +81,31 @@
   function renderHeroExtras() {
     const lang = state.lang;
 
-    const profilesEl = document.getElementById("profilesList");
-    if (profilesEl) {
-      profilesEl.innerHTML = DATA.profiles
-        .map(
-          (p) =>
-            `<a class="profile-pill" href="${escapeHtml(p.url)}" target="_blank" rel="noopener noreferrer">
-              <strong>${escapeHtml(p.label)}</strong>
-              <span>${escapeHtml(p.tag)}</span>
-            </a>`
-        )
-        .join("");
-    }
-
     const statsEl = document.getElementById("statsGrid");
     if (statsEl) {
       statsEl.innerHTML = DATA.stats
         .map(
           (s) =>
-            `<div class="stat-box">
+            `<div class="metric-item">
               <strong>${escapeHtml(s.value)}</strong>
               <span>${escapeHtml(s[lang])}</span>
             </div>`
         )
         .join("");
     }
-  }
 
-  function renderApps() {
-    const lang = state.lang;
-    const dict = DATA.ui[lang].apps;
-    const container = document.getElementById("appsGrid");
-    if (!container) return;
-
-    container.innerHTML = DATA.apps
-      .map((app) => {
-        const info = app[lang];
-        return `
-          <article class="app-card" style="--app-accent: ${escapeHtml(app.accent)}">
-            <div class="app-card-top">
-              <div class="app-icon-wrap">
-                <img src="${escapeHtml(app.icon)}" alt="${escapeHtml(info.name)}" width="48" height="48" loading="lazy" onerror="this.onerror=null;this.src='assets/icons/favicon.svg';" />
-              </div>
-              <span class="app-badge">${escapeHtml(info.badge)}</span>
-            </div>
-            <div>
-              <h3>${escapeHtml(info.name)}</h3>
-              <p class="app-tagline">${escapeHtml(info.tagline)}</p>
-            </div>
-            <p class="app-desc">${escapeHtml(info.description)}</p>
-            <div class="app-footer">
-              <span class="app-domain">${escapeHtml(app.displayUrl)}</span>
-              <a href="${escapeHtml(app.url)}" target="_blank" rel="noopener noreferrer" class="app-btn">
-                ${escapeHtml(dict.openBtn)} ↗
-              </a>
-            </div>
-          </article>`;
-      })
-      .join("");
+    const profilesEl = document.getElementById("profilesList");
+    if (profilesEl) {
+      profilesEl.innerHTML = DATA.profiles
+        .map(
+          (p) =>
+            `<a class="profile-link" href="${escapeHtml(p.url)}" target="_blank" rel="noopener noreferrer">
+              ${escapeHtml(p.label)}
+              <span>${escapeHtml(p.meta)}</span>
+            </a>`
+        )
+        .join("");
+    }
   }
 
   function renderAbout() {
@@ -135,7 +114,7 @@
     const interestsEl = document.getElementById("interestsList");
     if (interestsEl) {
       interestsEl.innerHTML = DATA.researchInterests[lang]
-        .map((item) => `<span class="tag">${escapeHtml(item)}</span>`)
+        .map((item) => `<span class="chip">${escapeHtml(item)}</span>`)
         .join("");
     }
 
@@ -144,10 +123,10 @@
       compEl.innerHTML = DATA.competencies
         .map(
           (group) => `
-          <div class="card comp-card">
+          <div class="panel comp-card">
             <h4>${escapeHtml(lang === "ar" ? group.arTitle : group.enTitle)}</h4>
-            <div class="tags-wrap">
-              ${group.items.map((item) => `<span class="tag">${escapeHtml(item)}</span>`).join("")}
+            <div class="chips">
+              ${group.items.map((item) => `<span class="chip">${escapeHtml(item)}</span>`).join("")}
             </div>
           </div>`
         )
@@ -167,13 +146,13 @@
           const org = lang === "ar" ? exp.orgAr : exp.orgEn;
           const bullets = lang === "ar" ? exp.bulletsAr : exp.bulletsEn;
           return `
-            <article class="card timeline-item">
-              <span class="period-badge">${escapeHtml(period)}</span>
+            <article class="panel timeline-card">
+              <span class="date-pill">${escapeHtml(period)}</span>
               <h4>${escapeHtml(role)}</h4>
-              <p class="timeline-org">${escapeHtml(org)}</p>
+              <p class="org-line">${escapeHtml(org)}</p>
               ${
                 bullets.length
-                  ? `<ul class="clean-list">${bullets.map((b) => `<li>${escapeHtml(b)}</li>`).join("")}</ul>`
+                  ? `<ul class="bullet-list">${bullets.map((b) => `<li>${escapeHtml(b)}</li>`).join("")}</ul>`
                   : ""
               }
             </article>`;
@@ -186,8 +165,8 @@
       eduEl.innerHTML = DATA.education
         .map(
           (edu) => `
-          <article class="card edu-card">
-            <span class="period-badge">${escapeHtml(edu.year)}</span>
+          <article class="panel edu-card">
+            <span class="date-pill">${escapeHtml(edu.year)}</span>
             <h4>${escapeHtml(lang === "ar" ? edu.degreeAr : edu.degreeEn)}</h4>
             <p class="edu-uni">${escapeHtml(lang === "ar" ? edu.uniAr : edu.uniEn)}</p>
             <p>${escapeHtml(lang === "ar" ? edu.detailAr : edu.detailEn)}</p>
@@ -217,8 +196,8 @@
       projEl.innerHTML = DATA.fundedProjects
         .map(
           (p) => `
-          <article class="card project-card">
-            <span class="period-badge">${escapeHtml(lang === "ar" ? p.periodAr : p.periodEn)}</span>
+          <article class="panel project-card">
+            <span class="date-pill">${escapeHtml(lang === "ar" ? p.periodAr : p.periodEn)}</span>
             <h4>${escapeHtml(p.title)}</h4>
             <p>${escapeHtml(lang === "ar" ? p.funderAr : p.funderEn)}</p>
           </article>`
@@ -252,7 +231,7 @@
     filtersEl.innerHTML = ["all", "journal", "editorial", "conference"]
       .map(
         (key) => `
-        <button type="button" class="filter-btn ${state.pubFilter === key ? "active" : ""}" data-filter="${key}">
+        <button type="button" class="filter-btn ${state.pubFilter === key ? "active" : ""}" data-filter="${key}" role="tab" aria-selected="${state.pubFilter === key}">
           ${escapeHtml(dict[key])} (${counts[key]})
         </button>`
       )
@@ -297,14 +276,14 @@
             const typeLabel = dict.filters[p.type] || p.type;
             return `
               <li class="pub-item">
-                <div class="pub-item-head">
-                  <span class="pub-type-badge">${escapeHtml(typeLabel)}</span>
-                  <span class="period-badge">${escapeHtml(p.year)}</span>
+                <div class="pub-head">
+                  <span class="pub-type">${escapeHtml(typeLabel)}</span>
+                  <span class="date-pill">${escapeHtml(p.year)}</span>
                 </div>
                 <p class="pub-citation">${escapeHtml(p.citation)}</p>
                 ${
                   p.doi
-                    ? `<a class="pub-doi" href="https://doi.org/${encodeURIComponent(p.doi)}" target="_blank" rel="noopener noreferrer">DOI: ${escapeHtml(p.doi)} ↗</a>`
+                    ? `<a class="pub-doi" href="https://doi.org/${encodeURIComponent(p.doi)}" target="_blank" rel="noopener noreferrer">DOI: ${escapeHtml(p.doi)}</a>`
                     : ""
                 }
               </li>`;
@@ -324,16 +303,49 @@
     }
   }
 
+  function renderApps() {
+    const lang = state.lang;
+    const dict = DATA.ui[lang].apps;
+    const container = document.getElementById("appsGrid");
+    if (!container) return;
+
+    container.innerHTML = DATA.apps
+      .map((app) => {
+        const info = app[lang];
+        return `
+          <article class="app-card">
+            <div class="app-header">
+              <div class="app-icon">
+                <img src="${escapeHtml(app.icon)}" alt="${escapeHtml(info.name)}" width="36" height="36" loading="lazy" onerror="this.onerror=null;this.src='assets/icons/favicon.svg';" />
+              </div>
+              <div>
+                <h3>${escapeHtml(info.name)}</h3>
+                <p class="app-tagline">${escapeHtml(info.tagline)}</p>
+              </div>
+            </div>
+            <p class="app-desc">${escapeHtml(info.description)}</p>
+            <div class="app-footer">
+              <span class="app-url">${escapeHtml(app.displayUrl)}</span>
+              <a href="${escapeHtml(app.url)}" target="_blank" rel="noopener noreferrer" class="app-link">
+                <span>${escapeHtml(dict.openBtn)}</span>
+                ${EXTERNAL_SVG}
+              </a>
+            </div>
+          </article>`;
+      })
+      .join("");
+  }
+
   function renderAll() {
     applyTheme();
     applyStaticTranslations();
     renderHeroExtras();
-    renderApps();
     renderAbout();
     renderExperienceAndEducation();
     renderResearch();
     renderPublicationFilters();
     renderPublications();
+    renderApps();
   }
 
   function bindEvents() {

@@ -1,74 +1,67 @@
 /* ==========================================================================
-   Dr. Tamer Ahmed Farrag — Official Website Data (CV as Source of Truth)
-   Bilingual (Arabic RTL default / English LTR)
+   Dr. Tamer Ahmed Farrag — Official Academic & Engineering Website Data
+   Source of Truth: Attached CV (2026) — Private phone & personal email omitted
    ========================================================================== */
 
 window.SITE_DATA = {
   ui: {
     ar: {
       brandName: "د. تامر أحمد فراج",
-      brandSub: "أستاذ مشارك في هندسة الحاسب",
+      brandSub: "هندسة الحاسب • جامعة الطائف",
       nav: {
-        apps: "تطبيقاتي وبرامجي",
         about: "نبذة والمهارات",
         experience: "الخبرات والمؤهلات",
-        research: "المشاريع البحثية",
+        research: "المشاريع والتحكيم",
         publications: "الأبحاث العلمية",
+        apps: "تطبيقاتي",
         contact: "التواصل"
       },
       langBtn: "EN",
       langBtnAria: "Switch to English",
       themeBtnAria: "تبديل المظهر الفاتح والداكن",
       hero: {
-        badge: "جامعة الطائف • هندسة الحاسب والذكاء الاصطناعي",
+        affiliation: "جامعة الطائف • قسم الهندسة الكهربائية (مجموعة هندسة الحاسب)",
         name: "د. تامر أحمد فراج",
         role: "أستاذ مشارك في هندسة الحاسب | عضو هيئة تدريس بجامعة الطائف",
         location: "الطائف، المملكة العربية السعودية",
         summary:
-          "أكاديمي في هندسة الحاسب ومطور برمجيات بخبرة تتجاوز 20 عاماً في التدريس الجامعي، أبحاث الذكاء الاصطناعي التطبيقي، وتطوير البرمجيات. عضو هيئة تدريس بجامعة الطائف منذ ديسمبر 2012، ومُرقّى لدرجة أستاذ مشارك في هندسة الحاسب من المجلس الأعلى للجامعات (مصر) في يونيو 2024.",
-        ctaApps: "استكشف تطبيقاتي",
+          "أكاديمي في هندسة الحاسب ومطور برمجيات بخبرة تزيد عن 20 عاماً في التدريس الجامعي، أبحاث الذكاء الاصطناعي التطبيقي، وتطوير البرمجيات. عضو هيئة تدريس بجامعة الطائف منذ ديسمبر 2012، ومُرقّى لدرجة أستاذ مشارك في هندسة الحاسب من المجلس الأعلى للجامعات (مصر) في يونيو 2024.",
+        ctaPublications: "الأبحاث العلمية",
         ctaContact: "تواصل معي",
-        profilesLabel: "الملفات الأكاديمية والتقنية"
-      },
-      statsNote: "إحصائيات الباحث العلمي (Google Scholar — نوفمبر 2026)",
-      apps: {
-        eyebrow: "مشاريعي البرمجية الرسمية",
-        title: "تطبيقاتي وبرامجي",
-        subtitle:
-          "تطبيقات ويب عملية مصممة بعناية لخدمة الاحتياجات اليومية وإدارة الأعمال بكفاءة وموثوقية عالية.",
-        openBtn: "فتح التطبيق",
-        domainLabel: "النطاق الرسمي"
+        statsNote: "إحصائيات Google Scholar — نوفمبر 2026"
       },
       about: {
-        eyebrow: "الملف المهني والأكاديمي",
-        title: "نبذة مهنية ومجالات البحث والكفاءات",
+        eyebrow: "الملف الأكاديمي والبحثي",
+        title: "الملخص المهني والاهتمامات البحثية والكفاءات",
         summaryTitle: "الملخص المهني",
         summaryText:
-          "أكاديمي في هندسة الحاسب ومطور برمجيات بخبرة تزيد عن 20 عاماً في التعليم الجامعي، وأبحاث الذكاء الاصطناعي التطبيقي، وهندسة البرمجيات. تجمع أبحاثي بين التعلم العميق وخوارزميات التحسين فائقة الاستدلال (Metaheuristic Optimization) للتنبؤ بالأحمال الكهربائية، وتشخيص الأعطال، والتحسين الهندسي. نشرت أكثر من 30 بحثاً علمياً محكماً (598 استشهاداً، معامل تأثير h-index = 12 وفق Google Scholar في نوفمبر 2026)، وباحث رئيسي (PI) في ثلاثة مشاريع بحثية ممولة، ومساهم فاعل في لجان الاعتماد الأكاديمي ABET وNCAAA.",
+          "أكاديمي في هندسة الحاسب ومطور برمجيات بخبرة تتجاوز 20 عاماً في التدريس الجامعي، أبحاث الذكاء الاصطناعي التطبيقي، وتطوير البرمجيات. عضو هيئة تدريس بجامعة الطائف منذ ديسمبر 2012، ومُرقّى لدرجة أستاذ مشارك في هندسة الحاسب من المجلس الأعلى للجامعات (مصر) في يونيو 2024. تجمع أبحاثي بين التعلم العميق وخوارزميات التحسين فائقة الاستدلال (Metaheuristic Optimization) للتنبؤ بالأحمال الكهربائية، وتشخيص الأعطال، والتحسين الهندسي. نشرت أكثر من 30 بحثاً علمياً محكماً (598 استشهاداً، معامل تأثير h-index = 12 وفق Google Scholar في نوفمبر 2026)، وباحث رئيسي في ثلاثة مشاريع بحثية ممولة، ومساهم فاعل في الاعتماد الأكاديمي ABET وNCAAA.",
         interestsTitle: "الاهتمامات البحثية",
-        competenciesTitle: "الكفاءات والمهارات الأساسية"
+        languagesTitle: "اللغات",
+        languagesText: "العربية (اللغة الأم) • الإنجليزية (إجادة مهنية متقدمة)"
       },
       experience: {
-        eyebrow: "المسيرة المهنية والعلمية",
-        title: "الخبرات الأكاديمية والمهنية والمؤهلات",
+        eyebrow: "المسيرة الأكاديمية والمهنية",
+        title: "الخبرات الوظيفية والمؤهلات والشهادات",
         expTitle: "الخبرات الوظيفية",
         eduTitle: "المؤهلات العلمية",
         certTitle: "الشهادات المهنية",
-        verifyMicrosoft: "التحقق من سجل شهادات Microsoft الرسمي"
+        verifyMicrosoft: "التحقق من سجل شهادات Microsoft"
       },
       research: {
-        eyebrow: "البحث العلمي والخدمة المهنية",
-        title: "المشاريع البحثية الممولة والخدمة الأكاديمية",
+        eyebrow: "المنح البحثية والخدمة العلمية",
+        title: "المشاريع الممولة، التحكيم العلمي، والتدريب",
         projectsTitle: "المشاريع البحثية الممولة (باحث رئيسي - PI)",
-        serviceTitle: "التحكيم العلمي والخدمة المهنية",
-        trainingTitle: "البرامج التدريبية المتخصصة"
+        serviceTitle: "التحكيم العلمي (Peer Review)",
+        serviceNote: "مراجعات علمية موثّقة على Web of Science (ResearcherID: O-5892-2014).",
+        trainingTitle: "التدريب المتخصص"
       },
       publications: {
         eyebrow: "الإنتاج العلمي المنشور",
         title: "الأبحاث والمؤلفات العلمية",
         subtitle:
-          "سجل الأبحاث المنشورة في المجلات الدولية المحكّمة، الافتتاحيات العلمية، والمؤتمرات وفصل الكتاب.",
-        searchPlaceholder: "ابحث بعنوان البحث، المجلة، السنة، أو المؤلفين...",
+          "الأبحاث المنشورة في المجلات الدولية المحكّمة، الافتتاحيات العلمية، المؤتمرات الدولية، وفصل الكتاب.",
+        searchPlaceholder: "ابحث بعنوان البحث، المجلة، السنة، أو المؤلف...",
         filters: {
           all: "الكل",
           journal: "مجلات علمية",
@@ -80,91 +73,86 @@ window.SITE_DATA = {
         showingUnit: "بحثاً",
         showAll: "عرض جميع الأبحاث",
         showLess: "عرض أحدث 8 أبحاث فقط",
-        noResults: "لا توجد أبحاث مطابقة لعبارة البحث الحالية.",
-        scholarBtn: "عرض الملف الكامل على Google Scholar"
+        noResults: "لا توجد أبحاث مطابقة لعبارة البحث.",
+        scholarBtn: "الملف الكامل على Google Scholar"
+      },
+      apps: {
+        eyebrow: "مشاريع برمجية مستقلة",
+        title: "تطبيقاتي وبرامجي",
+        subtitle:
+          "تطبيقات ويب عملية من تطويري لخدمة الاحتياجات اليومية وإدارة الأعمال.",
+        openBtn: "زيارة التطبيق"
       },
       contact: {
-        eyebrow: "قنوات الاتصال المباشر",
+        eyebrow: "التواصل الرسمي",
         title: "التواصل",
         subtitle:
-          "يسعدني تواصلكم للاستفسارات الأكاديمية، التعاون البحثي، أو الدعم الفني الخاص بالتطبيقات.",
-        cards: {
-          supportEmail: "دعم التطبيقات والموقع",
-          academicEmail: "البريد الأكاديمي (جامعة الطائف)",
-          personalEmail: "البريد الشخصي",
-          phone: "الهاتف / واتساب",
-          location: "المقر الحالي"
-        },
+          "للاستفسارات الأكاديمية والبحثية أو الدعم الفني الخاص بالتطبيقات.",
+        academicEmail: "البريد الأكاديمي (جامعة الطائف)",
+        supportEmail: "بريد الموقع ودعم التطبيقات",
+        locationLabel: "المقر",
         locationValue: "الطائف، المملكة العربية السعودية"
       },
       footer: {
-        rights: "© 2026 د. تامر أحمد فراج — جميع الحقوق محفوظة",
-        domain: "الموقع الرسمي: tfarrag.com"
+        rights: "© 2026 د. تامر أحمد فراج — tfarrag.com"
       }
     },
     en: {
       brandName: "Dr. Tamer Farrag",
-      brandSub: "Associate Professor of Computer Engineering",
+      brandSub: "Computer Engineering • Taif University",
       nav: {
-        apps: "My Apps",
         about: "About & Skills",
-        experience: "Experience & Education",
-        research: "Funded Research",
+        experience: "Experience",
+        research: "Grants & Service",
         publications: "Publications",
+        apps: "My Apps",
         contact: "Contact"
       },
       langBtn: "عربي",
       langBtnAria: "التبديل إلى اللغة العربية",
       themeBtnAria: "Toggle light and dark theme",
       hero: {
-        badge: "Taif University • Computer Engineering & Applied AI",
+        affiliation: "Taif University • Department of Electrical Engineering (Computer Engineering Group)",
         name: "Dr. Tamer Ahmed Farrag",
         role: "Associate Professor of Computer Engineering | Faculty Member, Taif University",
         location: "Taif, Saudi Arabia",
         summary:
-          "Computer engineering academic and software developer with 20+ years of experience in university teaching, applied AI research, and software development. Faculty member at Taif University since December 2012; promoted to Associate Professor by the Supreme Council of Universities, Egypt, in June 2024.",
-        ctaApps: "Explore My Apps",
-        ctaContact: "Get in Touch",
-        profilesLabel: "Academic & Developer Profiles"
-      },
-      statsNote: "Google Scholar metrics as of November 2026",
-      apps: {
-        eyebrow: "Official Software Products",
-        title: "My Apps & Software",
-        subtitle:
-          "Practical web applications engineered for everyday readiness, clinic queue operations, and personal asset management.",
-        openBtn: "Open App",
-        domainLabel: "Official URL"
+          "Computer engineering academic and software developer with 20+ years of experience in university teaching, applied AI research, and software development. Faculty member at Taif University since December 2012; promoted to Associate Professor of Computer Engineering by the Supreme Council of Universities, Egypt, in June 2024.",
+        ctaPublications: "View Publications",
+        ctaContact: "Contact",
+        statsNote: "Google Scholar metrics — Nov 2026"
       },
       about: {
-        eyebrow: "Academic & Engineering Profile",
-        title: "Professional Summary, Research & Competencies",
+        eyebrow: "Academic & Research Profile",
+        title: "Summary, Research Interests & Core Competencies",
         summaryTitle: "Professional Summary",
         summaryText:
           "Computer engineering academic and software developer with 20+ years of experience in university teaching, applied AI research, and software development. Faculty member at Taif University since December 2012; promoted to Associate Professor of Computer Engineering by the Supreme Council of Universities, Egypt, in June 2024. Research combines deep learning with metaheuristic optimization for load forecasting, fault diagnosis, and engineering optimization. 30+ publications (598 citations, h-index 12, Google Scholar, Nov 2026), Principal Investigator on three funded projects, and active contributor to ABET and NCAAA accreditation.",
         interestsTitle: "Research Interests",
-        competenciesTitle: "Core Competencies"
+        languagesTitle: "Languages",
+        languagesText: "Arabic (Native) • English (Professional Working Proficiency)"
       },
       experience: {
-        eyebrow: "Career & Academic Credentials",
+        eyebrow: "Career & Credentials",
         title: "Experience, Education & Certifications",
         expTitle: "Professional Experience",
         eduTitle: "Education",
         certTitle: "Certifications",
-        verifyMicrosoft: "Verify Microsoft Credentials"
+        verifyMicrosoft: "Verify Microsoft Transcript"
       },
       research: {
-        eyebrow: "Grants & Academic Service",
-        title: "Funded Research Projects & Professional Service",
+        eyebrow: "Funded Research & Academic Service",
+        title: "Funded Projects, Peer Review & Training",
         projectsTitle: "Funded Research Projects (Principal Investigator)",
-        serviceTitle: "Peer Review & Professional Service",
-        trainingTitle: "Specialized Training"
+        serviceTitle: "Professional Service (Peer Reviewer)",
+        serviceNote: "Verified peer reviews on Web of Science (ResearcherID: O-5892-2014).",
+        trainingTitle: "Training"
       },
       publications: {
         eyebrow: "Scholarly Output",
         title: "Publications",
         subtitle:
-          "Peer-reviewed journal articles, editorials, conference papers, and book chapter.",
+          "Peer-reviewed journal articles, editorials, international conference papers, and book chapter.",
         searchPlaceholder: "Search by title, journal, year, or author...",
         filters: {
           all: "All",
@@ -178,76 +166,69 @@ window.SITE_DATA = {
         showAll: "Show All Publications",
         showLess: "Show Latest 8 Only",
         noResults: "No publications match your search query.",
-        scholarBtn: "View Full Google Scholar Profile"
+        scholarBtn: "Full Profile on Google Scholar"
+      },
+      apps: {
+        eyebrow: "Independent Software",
+        title: "My Apps & Software",
+        subtitle:
+          "Practical web applications I designed and built for everyday readiness, clinics, and personal savings.",
+        openBtn: "Open App"
       },
       contact: {
-        eyebrow: "Direct Channels",
+        eyebrow: "Official Channels",
         title: "Contact",
         subtitle:
-          "Feel free to reach out for academic collaboration, research inquiries, or app support.",
-        cards: {
-          supportEmail: "Apps & Website Support",
-          academicEmail: "Academic Email (Taif University)",
-          personalEmail: "Personal Email",
-          phone: "Phone / WhatsApp",
-          location: "Location"
-        },
+          "Reach out for academic collaboration, research inquiries, or app support.",
+        academicEmail: "Academic Email (Taif University)",
+        supportEmail: "Website & App Support",
+        locationLabel: "Location",
         locationValue: "Taif, Saudi Arabia"
       },
       footer: {
-        rights: "© 2026 Dr. Tamer Ahmed Farrag — All rights reserved",
-        domain: "Official Website: tfarrag.com"
+        rights: "© 2026 Dr. Tamer Ahmed Farrag — tfarrag.com"
       }
     }
   },
 
   stats: [
-    { value: "20+", ar: "سنة خبرة أكاديمية وتقنية", en: "Years of Experience" },
-    { value: "30+", ar: "بحثاً علمياً منشوراً", en: "Published Papers" },
-    { value: "598", ar: "استشهاداً علمياً", en: "Citations" },
-    { value: "12", ar: "معامل التأثير h-index", en: "h-index (Scholar)" }
+    { value: "20+", ar: "سنة خبرة", en: "Years Experience" },
+    { value: "30+", ar: "بحثاً منشوراً", en: "Publications" },
+    { value: "598", ar: "استشهاداً", en: "Citations" },
+    { value: "12", ar: "h-index", en: "h-index" }
   ],
 
+  /* Strictly the 6 profiles listed in the CV */
   profiles: [
     {
       label: "Google Scholar",
       url: "https://scholar.google.com/citations?user=Tu23DggAAAAJ&hl=en",
-      tag: "Citations: 598 • h-index: 12"
+      meta: "h-index 12"
     },
     {
       label: "ORCID",
       url: "https://orcid.org/0000-0003-1976-138X",
-      tag: "0000-0003-1976-138X"
+      meta: "0000-0003-1976-138X"
     },
     {
       label: "Scopus",
       url: "https://www.scopus.com/authid/detail.uri?authorId=16030245000",
-      tag: "ID: 16030245000"
+      meta: "16030245000"
     },
     {
       label: "Web of Science",
       url: "https://www.webofscience.com/wos/author/record/O-5892-2014",
-      tag: "O-5892-2014"
+      meta: "O-5892-2014"
     },
     {
       label: "LinkedIn",
       url: "https://www.linkedin.com/in/tfarrag2000/",
-      tag: "in/tfarrag2000"
+      meta: "in/tfarrag2000"
     },
     {
       label: "GitHub",
       url: "https://github.com/tfarrag2000",
-      tag: "@tfarrag2000"
-    },
-    {
-      label: "YouTube",
-      url: "https://www.youtube.com/@TamerAhmedFarrag",
-      tag: "@TamerAhmedFarrag"
-    },
-    {
-      label: "SlideShare",
-      url: "https://www.slideshare.net/TamerAhmedFarrag",
-      tag: "Presentations"
+      meta: "tfarrag2000"
     }
   ],
 
@@ -257,20 +238,17 @@ window.SITE_DATA = {
       url: "https://maouna.tfarrag.com/",
       displayUrl: "maouna.tfarrag.com",
       icon: "https://maouna.tfarrag.com/icons/icon-v2.svg",
-      accent: "#0f5132",
       ar: {
         name: "مؤونة (Maouna)",
         tagline: "جاهزية المنزل للطوارئ",
         description:
-          "تطبيق ذكي لمتابعة جاهزية المنزل للطوارئ من المياه والغذاء والكهرباء والأوراق المهمة، ويعمل بدون إنترنت لضمان الاعتمادية في كل وقت.",
-        badge: "يعمل بدون إنترنت"
+          "متابعة جاهزية المنزل للطوارئ من المياه والغذاء والكهرباء والأوراق المهمة، ويعمل بدون إنترنت."
       },
       en: {
         name: "Maouna (مؤونة)",
         tagline: "Home Emergency Readiness",
         description:
-          "Practical offline-first web app to track household emergency readiness across water, food, backup power, and essential documents.",
-        badge: "Offline-First"
+          "Offline-first readiness tracker for household water, food, backup power, and essential documents."
       }
     },
     {
@@ -278,20 +256,17 @@ window.SITE_DATA = {
       url: "https://mawaidy.tfarrag.com/",
       displayUrl: "mawaidy.tfarrag.com",
       icon: "https://mawaidy.tfarrag.com/app-icon.png",
-      accent: "#1d4ed8",
       ar: {
         name: "مواعيدي (Mawaidy)",
         tagline: "إدارة الحجوزات والطوابير للعيادات",
         description:
-          "منصة متكاملة لتنظيم حجوزات المواعيد وإدارة طوابير الانتظار في العيادات والمراكز الطبية بسلاسة مع تنبيهات فورية وتجربة واضحة للمرضى.",
-        badge: "إدارة العيادات"
+          "تنظيم حجوزات المواعيد وإدارة طوابير الانتظار في العيادات بسلاسة لتقليل أوقات الانتظار."
       },
       en: {
         name: "Mawaidy (مواعيدي)",
-        tagline: "Clinic Appointments & Queue Management",
+        tagline: "Clinic Appointments & Queues",
         description:
-          "Streamlined clinic appointment scheduling and live queue management platform designed to reduce wait times and organize patient flow.",
-        badge: "Clinic Queue"
+          "Streamlined clinic appointment scheduling and live queue management for smoother patient flow."
       }
     },
     {
@@ -299,20 +274,17 @@ window.SITE_DATA = {
       url: "https://mymetals.tfarrag.com/",
       displayUrl: "mymetals.tfarrag.com",
       icon: "https://mymetals.tfarrag.com/app-icon.png",
-      accent: "#b45309",
       ar: {
         name: "معادني (MyMetals)",
         tagline: "متابعة مدخرات الذهب والفضة وحساب الزكاة",
         description:
-          "خزينة رقمية خاصة لمتابعة مدخرات الذهب والفضة والسيولة بمختلف العيارات والعملات مع حساب دقيق للنصاب والحول ومقدار الزكاة.",
-        badge: "الادخار والزكاة"
+          "متابعة مدخرات الذهب والفضة والسيولة بمختلف العيارات والعملات مع حساب دقيق للزكاة والنصاب."
       },
       en: {
         name: "MyMetals (معادني)",
-        tagline: "Gold & Silver Savings and Zakat Tracker",
+        tagline: "Gold, Silver & Zakat Tracker",
         description:
-          "Dedicated vault for tracking gold, silver, and cash savings with multi-currency support and accurate Zakat & Nisab calculation.",
-        badge: "Savings & Zakat"
+          "Personal vault for gold, silver, and liquid savings with multi-currency Zakat and Nisab calculation."
       }
     }
   ],
@@ -320,12 +292,12 @@ window.SITE_DATA = {
   researchInterests: {
     ar: [
       "التعلم العميق (Deep Learning)",
-      "خوارزميات التحسين فائقة الاستدلال",
+      "خوارزميات التحسين (Metaheuristic Optimization)",
       "التنبؤ بأحمال وأسعار الطاقة",
       "تشخيص الأعطال",
       "الذكاء الاصطناعي القابل للتفسير (XAI)",
       "الرؤية الحاسوبية (Computer Vision)",
-      "خدمات الويب الدلالية (Semantic Web Services)"
+      "خدمات الويب الدلالية"
     ],
     en: [
       "Deep Learning",
@@ -354,7 +326,7 @@ window.SITE_DATA = {
       ]
     },
     {
-      arTitle: "البرمجة والأدوات التقنية",
+      arTitle: "البرمجة والأدوات",
       enTitle: "Programming & Tools",
       items: [
         "Python",
@@ -362,9 +334,10 @@ window.SITE_DATA = {
         "Keras",
         "Scikit-learn",
         "C#",
-        ".NET / ASP.NET",
+        ".NET",
+        "ASP.NET",
         "Java",
-        "C / C++",
+        "C/C++",
         "MATLAB",
         "JavaScript",
         "PHP",
@@ -376,8 +349,8 @@ window.SITE_DATA = {
       ]
     },
     {
-      arTitle: "الكفاءات الأكاديمية والجودة",
-      enTitle: "Academic & Accreditation",
+      arTitle: "الكفاءات الأكاديمية",
+      enTitle: "Academic",
       items: [
         "Curriculum Development",
         "ABET Accreditation",
@@ -403,9 +376,9 @@ window.SITE_DATA = {
     {
       periodAr: "ديسمبر 2012 – الحاضر",
       periodEn: "Dec 2012 – Present",
-      roleAr: "أستاذ مساعد (مجموعة هندسة الحاسب)",
+      roleAr: "أستاذ مساعد، جامعة الطائف",
       roleEn: "Assistant Professor, Taif University",
-      orgAr: "قسم الهندسة الكهربائية (مجموعة هندسة الحاسب)، كلية الهندسة، جامعة الطائف — السعودية",
+      orgAr: "قسم الهندسة الكهربائية (مجموعة هندسة الحاسب)، كلية الهندسة، الطائف، السعودية",
       orgEn: "Department of Electrical Engineering (Computer Engineering Group), College of Engineering, Taif, Saudi Arabia",
       bulletsAr: [
         "تدريس المقررات الأساسية في هندسة الحاسب: التصميم المنطقي الرقمي، معمارية الحاسبات، المعالجات الدقيقة، نظم التشغيل، تراكيب البيانات، شبكات الحاسب، الشبكات العصبية والأنظمة الضبابية، والبرمجة.",
@@ -425,12 +398,12 @@ window.SITE_DATA = {
     {
       periodAr: "يونيو 2024 – سبتمبر 2024",
       periodEn: "Jun 2024 – Sep 2024",
-      roleAr: "أستاذ مشارك في هندسة الحاسب",
-      roleEn: "Associate Professor",
-      orgAr: "معهد مصر العالي للهندسة والتكنولوجيا، قسم هندسة الاتصالات، المنصورة — مصر",
-      orgEn: "Misr Higher Institute for Engineering and Technology, Dept. of Communications Engineering, Mansoura, Egypt",
+      roleAr: "أستاذ مشارك، معهد مصر العالي للهندسة والتكنولوجيا",
+      roleEn: "Associate Professor, Misr Higher Institute for Engineering and Technology",
+      orgAr: "هندسة الحاسب، قسم هندسة الاتصالات، المنصورة، مصر",
+      orgEn: "Computer Engineering, Department of Communications Engineering, Mansoura, Egypt",
       bulletsAr: [
-        "مُرقّى بقرار وزاري (يونيو 2024) بعد فحص الإنتاج العلمي من اللجنة العلمية الدائمة بالمجلس الأعلى للجامعات."
+        "مُرقّى بقرار وزاري (يونيو 2024) بعد فحص الإنتاج العلمي من المجلس الأعلى للجامعات."
       ],
       bulletsEn: [
         "Promoted by ministerial decree (June 2024) after review by the Supreme Council of Universities."
@@ -439,20 +412,20 @@ window.SITE_DATA = {
     {
       periodAr: "نوفمبر 2012 – يونيو 2024",
       periodEn: "Nov 2012 – Jun 2024",
-      roleAr: "أستاذ مساعد",
-      roleEn: "Assistant Professor",
-      orgAr: "معهد مصر العالي للهندسة والتكنولوجيا، قسم هندسة الاتصالات والإلكترونيات، المنصورة — مصر",
-      orgEn: "Misr Higher Institute for Engineering and Technology, Dept. of Communications and Electronics, Mansoura, Egypt",
+      roleAr: "أستاذ مساعد، معهد مصر العالي للهندسة والتكنولوجيا",
+      roleEn: "Assistant Professor, Misr Higher Institute for Engineering and Technology",
+      orgAr: "قسم هندسة الاتصالات والإلكترونيات، المنصورة، مصر",
+      orgEn: "Department of Communications and Electronics, Mansoura, Egypt",
       bulletsAr: [],
       bulletsEn: []
     },
     {
       periodAr: "سبتمبر 2006 – نوفمبر 2012",
       periodEn: "Sep 2006 – Nov 2012",
-      roleAr: "مدرس مساعد",
-      roleEn: "Assistant Lecturer",
-      orgAr: "معهد مصر العالي للهندسة والتكنولوجيا، قسم هندسة الاتصالات والإلكترونيات، المنصورة — مصر",
-      orgEn: "Misr Higher Institute for Engineering and Technology, Dept. of Communications and Electronics, Mansoura, Egypt",
+      roleAr: "مدرس مساعد، معهد مصر العالي للهندسة والتكنولوجيا",
+      roleEn: "Assistant Lecturer, Misr Higher Institute for Engineering and Technology",
+      orgAr: "قسم هندسة الاتصالات والإلكترونيات، المنصورة، مصر",
+      orgEn: "Department of Communications and Electronics, Mansoura, Egypt",
       bulletsAr: [
         "تدريس مقررات الإلكترونيات والبرمجة وهندسة الحاسب بالتوازي مع إتمام درجتي الماجستير والدكتوراه."
       ],
@@ -463,12 +436,12 @@ window.SITE_DATA = {
     {
       periodAr: "ديسمبر 2003 – أغسطس 2006",
       periodEn: "Dec 2003 – Aug 2006",
-      roleAr: "مدرب مايكروسوفت معتمد (MCSD)",
-      roleEn: "Certified Microsoft Trainer (MCSD)",
-      orgAr: "مركز الحساب العلمي، جامعة المنصورة — مصر",
-      orgEn: "Scientific Computing Center, Mansoura University, Egypt",
+      roleAr: "مدرب مايكروسوفت معتمد (MCSD)، مركز الحساب العلمي، جامعة المنصورة",
+      roleEn: "Certified Microsoft Trainer (MCSD), Scientific Computing Center, Mansoura University",
+      orgAr: "جامعة المنصورة، مصر",
+      orgEn: "Mansoura University, Egypt",
       bulletsAr: [
-        "تدريس جميع مسارات التأهيل لشهادة Microsoft MCSD باستخدام C#.NET وVB.NET، وبناء نظام حجز الدورات بالمركز."
+        "تدريس جميع مسارات Microsoft MCSD باستخدام C#.NET وVB.NET، وبناء نظام حجز الدورات بالمركز."
       ],
       bulletsEn: [
         "Taught all Microsoft MCSD preparation tracks using C#.NET and VB.NET; built the center's course reservation system."
@@ -477,22 +450,22 @@ window.SITE_DATA = {
     {
       periodAr: "يناير 2003 – نوفمبر 2003",
       periodEn: "Jan 2003 – Nov 2003",
-      roleAr: "معيد وباحث",
-      roleEn: "Teaching and Research Assistant",
-      orgAr: "قسم هندسة الحاسبات والنظم، كلية الهندسة، جامعة المنصورة — مصر",
-      orgEn: "Department of Computers and Systems Engineering, Faculty of Engineering, Mansoura University",
+      roleAr: "معيد وباحث، جامعة المنصورة",
+      roleEn: "Teaching and Research Assistant, Mansoura University",
+      orgAr: "قسم هندسة الحاسبات والنظم، كلية الهندسة، جامعة المنصورة",
+      orgEn: "Department of Computers and Systems Engineering, Faculty of Engineering",
       bulletsAr: [],
       bulletsEn: []
     },
     {
       periodAr: "مايو 2002 – ديسمبر 2002",
       periodEn: "May 2002 – Dec 2002",
-      roleAr: "مدير فني (Technical Manager)",
-      roleEn: "Technical Manager",
-      orgAr: "الشركة العربية لتكنولوجيا المعلومات (ISP)",
-      orgEn: "Arab Information Technology Company (ISP)",
+      roleAr: "مدير فني، الشركة العربية لتكنولوجيا المعلومات (ISP)",
+      roleEn: "Technical Manager, Arab Information Technology Company (ISP)",
+      orgAr: "مصر",
+      orgEn: "Egypt",
       bulletsAr: [
-        "بناء نظام تحليل سجلات الدخول لخدمة الإنترنت المجاني باستخدام C#.NET وSQL Server."
+        "بناء نظام تحليل سجلات لخدمة الإنترنت المجاني باستخدام C#.NET وSQL Server."
       ],
       bulletsEn: [
         "Built a log analysis system for the free internet access service using C#.NET and SQL Server."
@@ -505,7 +478,7 @@ window.SITE_DATA = {
       year: "2008 – 2012",
       degreeAr: "دكتوراه في الهندسة (نظم التحكم الآلي)",
       degreeEn: "Ph.D. in Engineering (Automatic Control Systems)",
-      uniAr: "قسم هندسة الحاسبات والنظم، كلية الهندسة، جامعة المنصورة",
+      uniAr: "قسم هندسة الحاسبات والنظم، جامعة المنصورة",
       uniEn: "Department of Computers and Systems Engineering, Mansoura University",
       detailAr:
         "الرسالة: An Intelligent Approach for Discovery and Classification of Semantic Web Services — المشرفون: أ.د. هشام عرفات علي، أ.د. أحمد إبراهيم صالح.",
@@ -516,7 +489,7 @@ window.SITE_DATA = {
       year: "2003 – 2006",
       degreeAr: "ماجستير في الهندسة (نظم التحكم الآلي)",
       degreeEn: "M.Sc. in Engineering (Automatic Control Systems)",
-      uniAr: "قسم هندسة الحاسبات والنظم، كلية الهندسة، جامعة المنصورة",
+      uniAr: "قسم هندسة الحاسبات والنظم، جامعة المنصورة",
       uniEn: "Department of Computers and Systems Engineering, Mansoura University",
       detailAr:
         "الرسالة: Scheduling Mechanism for Mobile Computing — المشرفون: أ.د. عايدة عثمان، أ.د. هشام عرفات علي.",
@@ -527,10 +500,10 @@ window.SITE_DATA = {
       year: "1997 – 2002",
       degreeAr: "بكالوريوس هندسة الحاسبات والنظم",
       degreeEn: "B.Sc. in Computers and Systems Engineering",
-      uniAr: "كلية الهندسة، جامعة المنصورة",
+      uniAr: "جامعة المنصورة",
       uniEn: "Mansoura University",
       detailAr:
-        "التقدير: امتياز مع مرتبة الشرف (84.37%)، الترتيب الرابع على الدفعة. مشروع التخرج: Multimedia Conferencing using Java Media Framework (امتياز).",
+        "امتياز مع مرتبة الشرف (84.37%)، الترتيب الرابع. مشروع التخرج: Multimedia Conferencing using Java Media Framework (امتياز).",
       detailEn:
         "Excellent with Honors (84.37%), ranked 4th. Graduation project: Multimedia Conferencing using Java Media Framework (Excellent)."
     }
@@ -551,22 +524,22 @@ window.SITE_DATA = {
       periodAr: "يناير 2013 – أكتوبر 2013",
       periodEn: "Jan 2013 – Oct 2013",
       title: "A Novel Adaptive Intelligence Approach to Design a Semantic Description Framework for Semantic Grid Resources",
-      funderAr: "جامعة الطائف (باحث رئيسي - PI)",
-      funderEn: "Taif University (Principal Investigator)"
+      funderAr: "جامعة الطائف — باحث رئيسي (PI)",
+      funderEn: "Taif University — Principal Investigator"
     },
     {
       periodAr: "سبتمبر 2016 – يونيو 2017",
       periodEn: "Sep 2016 – Jun 2017",
       title: "Cloud Computing for Short-Term Load Forecasting Based on Modern Machine Learning Technique",
-      funderAr: "جامعة الطائف (باحث رئيسي - PI)",
-      funderEn: "Taif University (Principal Investigator)"
+      funderAr: "جامعة الطائف — باحث رئيسي (PI)",
+      funderEn: "Taif University — Principal Investigator"
     },
     {
       periodAr: "2018",
       periodEn: "2018",
       title: "Deep Learning and Big Data Techniques for Long-Term Load Forecasting",
-      funderAr: "جامعة الطائف (باحث رئيسي - PI)",
-      funderEn: "Taif University (Principal Investigator)"
+      funderAr: "جامعة الطائف — باحث رئيسي (PI)",
+      funderEn: "Taif University — Principal Investigator"
     }
   ],
 
@@ -584,7 +557,7 @@ window.SITE_DATA = {
       en: "Huawei HCNE Certification Curriculum (three weeks): OSI model, Ethernet switching, WAN and routing protocols, DDR and ISDN, HSRP, 2003."
     },
     {
-      ar: "برنامج تدريب المدربين (Train the Trainers - ToT)، نيوهورايزون، الإسكندرية، مصر (2004).",
+      ar: "تدريب المدربين (Train the Trainers - ToT)، نيوهورايزون، الإسكندرية، مصر (2004).",
       en: "Train the Trainers (ToT), New Horizons, Alexandria, Egypt, 2004."
     }
   ],
