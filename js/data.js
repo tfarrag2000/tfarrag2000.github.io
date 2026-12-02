@@ -376,8 +376,8 @@ window.SITE_DATA = {
     {
       periodAr: "حالياً",
       periodEn: "Current",
-      roleAr: "أستاذ مساعد، جامعة الطائف",
-      roleEn: "Assistant Professor, Taif University",
+      roleAr: "أستاذ مشارك، جامعة الطائف",
+      roleEn: "Associate Professor, Taif University",
       orgAr: "قسم الهندسة الكهربائية (مجموعة هندسة الحاسب)، كلية الهندسة، الطائف، السعودية",
       orgEn: "Department of Electrical Engineering (Computer Engineering Group), College of Engineering, Taif, Saudi Arabia",
       bulletsAr: [
