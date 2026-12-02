@@ -5,11 +5,11 @@
    ========================================================================== */
 
 :root {
-  --color-primary: #8A6414;
+  --color-primary: #7A5810;
   --color-on-primary: #FFFFFF;
   --color-secondary: #635E55;
-  --color-accent: #9A7220;
-  --color-accent-soft: rgba(154, 114, 32, 0.12);
+  --color-accent: #7A5810;
+  --color-accent-soft: rgba(122, 88, 16, 0.12);
   --color-bg: #F4F0E8;
   --color-bg-muted: #EFE9DE;
   --color-surface: #FFFFFF;
@@ -17,7 +17,7 @@
   --color-fg-muted: #635E55;
   --color-border: #DCCFB8;
   --color-border-subtle: #E8DFCF;
-  --color-ring: #8A6414;
+  --color-ring: #7A5810;
   --shadow-xs: 0 1px 2px rgba(107, 78, 18, 0.04);
   --shadow-sm: 0 4px 14px rgba(107, 78, 18, 0.05);
   --radius-md: 12px;
@@ -197,8 +197,8 @@ input {
 }
 
 .ctrl-btn {
-  min-height: 40px;
-  min-width: 40px;
+  min-height: 44px;
+  min-width: 44px;
   padding-inline: 0.75rem;
   border-radius: 9px;
   border: 1px solid var(--color-border);
@@ -215,7 +215,7 @@ input {
 
 .ctrl-btn.icon-only {
   padding-inline: 0;
-  width: 40px;
+  width: 44px;
 }
 
 .ctrl-btn:hover {
@@ -417,7 +417,7 @@ input {
   display: inline-flex;
   align-items: center;
   gap: 0.4rem;
-  min-height: 36px;
+  min-height: 44px;
   padding: 0.28rem 0.75rem;
   border-radius: 999px;
   border: 1px solid var(--color-border-subtle);
@@ -716,7 +716,7 @@ html[lang="ar"] .section-eyebrow {
 }
 
 .filter-btn {
-  min-height: 40px;
+  min-height: 44px;
   padding: 0.4rem 0.9rem;
   border-radius: 999px;
   border: 1px solid var(--color-border);
@@ -759,7 +759,7 @@ html[lang="ar"] .section-eyebrow {
 
 .search-field input {
   width: 100%;
-  min-height: 42px;
+  min-height: 44px;
   padding-inline: 2.4rem 0.9rem;
   border-radius: 10px;
   border: 1px solid var(--color-border);
