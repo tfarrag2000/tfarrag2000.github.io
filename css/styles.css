@@ -1,44 +1,44 @@
 /* ==========================================================================
    Dr. Tamer Ahmed Farrag — UI/UX Pro Max Design System
    Style: Swiss Modernism 2.0 / Editorial Academic
-   Palette: Scholarly Navy (#1E3A5F) + Citation Amber (#B45309) + Paper Surface
+   Palette: MyMetals Pearl (light) + Noir Gold (dark)
    ========================================================================== */
 
 :root {
-  --color-primary: #1E3A5F;
+  --color-primary: #7A5810;
   --color-on-primary: #FFFFFF;
-  --color-secondary: #334155;
-  --color-accent: #B45309;
-  --color-accent-soft: rgba(180, 83, 9, 0.1);
-  --color-bg: #F8FAFC;
-  --color-bg-muted: #F1F5F9;
+  --color-secondary: #635E55;
+  --color-accent: #7A5810;
+  --color-accent-soft: rgba(122, 88, 16, 0.12);
+  --color-bg: #F4F0E8;
+  --color-bg-muted: #EFE9DE;
   --color-surface: #FFFFFF;
-  --color-fg: #0F172A;
-  --color-fg-muted: #475569;
-  --color-border: #CBD5E1;
-  --color-border-subtle: #E2E8F0;
-  --color-ring: #1E3A5F;
-  --shadow-xs: 0 1px 2px rgba(15, 23, 42, 0.04);
-  --shadow-sm: 0 4px 14px rgba(15, 23, 42, 0.05);
+  --color-fg: #1C1917;
+  --color-fg-muted: #635E55;
+  --color-border: #DCCFB8;
+  --color-border-subtle: #E8DFCF;
+  --color-ring: #7A5810;
+  --shadow-xs: 0 1px 2px rgba(107, 78, 18, 0.04);
+  --shadow-sm: 0 4px 14px rgba(107, 78, 18, 0.05);
   --radius-md: 12px;
   --radius-lg: 16px;
   --header-h: 68px;
 }
 
 [data-theme="dark"] {
-  --color-primary: #93C5FD;
-  --color-on-primary: #0B1120;
-  --color-secondary: #CBD5E1;
-  --color-accent: #F59E0B;
-  --color-accent-soft: rgba(245, 158, 11, 0.14);
-  --color-bg: #0B1120;
-  --color-bg-muted: #0F172A;
-  --color-surface: #111827;
-  --color-fg: #F1F5F9;
-  --color-fg-muted: #94A3B8;
-  --color-border: #263348;
-  --color-border-subtle: #1E293B;
-  --color-ring: #93C5FD;
+  --color-primary: #D4AF37;
+  --color-on-primary: #131210;
+  --color-secondary: #C9C4B8;
+  --color-accent: #E5C888;
+  --color-accent-soft: rgba(229, 200, 136, 0.14);
+  --color-bg: #131210;
+  --color-bg-muted: #1A1916;
+  --color-surface: #211F1C;
+  --color-fg: #F7F7F8;
+  --color-fg-muted: #A1A2AA;
+  --color-border: #3A3428;
+  --color-border-subtle: #2A2722;
+  --color-ring: #D4AF37;
   --shadow-xs: 0 1px 2px rgba(0, 0, 0, 0.25);
   --shadow-sm: 0 6px 18px rgba(0, 0, 0, 0.3);
 }
@@ -144,8 +144,8 @@ input {
   width: 38px;
   height: 38px;
   border-radius: 10px;
-  background: #1E3A5F;
-  color: #FFFFFF;
+  background: var(--color-primary);
+  color: var(--color-on-primary);
   font-weight: 700;
   font-size: 0.92rem;
   display: grid;
@@ -197,8 +197,8 @@ input {
 }
 
 .ctrl-btn {
-  min-height: 40px;
-  min-width: 40px;
+  min-height: 44px;
+  min-width: 44px;
   padding-inline: 0.75rem;
   border-radius: 9px;
   border: 1px solid var(--color-border);
@@ -215,7 +215,7 @@ input {
 
 .ctrl-btn.icon-only {
   padding-inline: 0;
-  width: 40px;
+  width: 44px;
 }
 
 .ctrl-btn:hover {
@@ -372,8 +372,8 @@ input {
 }
 
 .btn-primary {
-  background: #1E3A5F;
-  color: #FFFFFF;
+  background: var(--color-primary);
+  color: var(--color-on-primary);
 }
 
 [data-theme="dark"] .btn-primary {
@@ -417,7 +417,7 @@ input {
   display: inline-flex;
   align-items: center;
   gap: 0.4rem;
-  min-height: 36px;
+  min-height: 44px;
   padding: 0.28rem 0.75rem;
   border-radius: 999px;
   border: 1px solid var(--color-border-subtle);
@@ -716,7 +716,7 @@ html[lang="ar"] .section-eyebrow {
 }
 
 .filter-btn {
-  min-height: 40px;
+  min-height: 44px;
   padding: 0.4rem 0.9rem;
   border-radius: 999px;
   border: 1px solid var(--color-border);
@@ -729,9 +729,9 @@ html[lang="ar"] .section-eyebrow {
 }
 
 .filter-btn.active {
-  background: #1E3A5F;
-  color: #FFFFFF;
-  border-color: #1E3A5F;
+  background: var(--color-primary);
+  color: var(--color-on-primary);
+  border-color: var(--color-primary);
 }
 
 [data-theme="dark"] .filter-btn.active {
@@ -759,7 +759,7 @@ html[lang="ar"] .section-eyebrow {
 
 .search-field input {
   width: 100%;
-  min-height: 42px;
+  min-height: 44px;
   padding-inline: 2.4rem 0.9rem;
   border-radius: 10px;
   border: 1px solid var(--color-border);
@@ -1078,6 +1078,37 @@ a.contact-item:hover {
   .section {
     padding-block: 2.5rem;
   }
+}
+
+.skip-link {
+  position: absolute;
+  inset-inline-start: 1rem;
+  top: -100px;
+  z-index: 1000;
+  padding: 0.75rem 1.1rem;
+  border-radius: var(--radius-md);
+  background: var(--color-primary);
+  color: var(--color-on-primary);
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.skip-link:focus {
+  top: 0.75rem;
+}
+
+main:focus {
+  outline: none;
+}
+
+.timeline-card[hidden] {
+  display: none;
+}
+
+.exp-toggle {
+  align-self: center;
+  justify-self: center;
+  margin-top: 0.25rem;
 }
 
 @media (prefers-reduced-motion: reduce) {

@@ -18,7 +18,8 @@
 
   const state = {
     lang: localStorage.getItem("tf_lang") || "ar",
-    theme: localStorage.getItem("tf_theme") || "light",
+    theme: localStorage.getItem("tf_theme") || (window.matchMedia && matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light"),
+    showOlderExp: false,
     pubFilter: "all",
     pubQuery: "",
     showAllPubs: false
@@ -139,14 +140,15 @@
 
     const expEl = document.getElementById("experienceTimeline");
     if (expEl) {
-      expEl.innerHTML = DATA.experience
-        .map((exp) => {
+      const VISIBLE_EXP = 2;
+      const cards = DATA.experience
+        .map((exp, i) => {
           const period = lang === "ar" ? exp.periodAr : exp.periodEn;
           const role = lang === "ar" ? exp.roleAr : exp.roleEn;
           const org = lang === "ar" ? exp.orgAr : exp.orgEn;
           const bullets = lang === "ar" ? exp.bulletsAr : exp.bulletsEn;
           return `
-            <article class="panel timeline-card">
+            <article class="panel timeline-card"${i >= VISIBLE_EXP && !state.showOlderExp ? " hidden" : ""}>
               <span class="date-pill">${escapeHtml(period)}</span>
               <h4>${escapeHtml(role)}</h4>
               <p class="org-line">${escapeHtml(org)}</p>
@@ -158,6 +160,23 @@
             </article>`;
         })
         .join("");
+      const hiddenCount = DATA.experience.length - VISIBLE_EXP;
+      const dict = DATA.ui[lang].experience;
+      expEl.innerHTML =
+        cards +
+        (hiddenCount > 0
+          ? `<button type="button" class="btn btn-secondary exp-toggle" id="expToggle" aria-expanded="${state.showOlderExp}">${escapeHtml(
+              state.showOlderExp ? dict.hideOlder : `${dict.showOlder} (${hiddenCount})`
+            )}</button>`
+          : "");
+      const toggle = document.getElementById("expToggle");
+      if (toggle) {
+        toggle.addEventListener("click", () => {
+          state.showOlderExp = !state.showOlderExp;
+          renderExperienceAndEducation();
+          if (!state.showOlderExp) expEl.scrollIntoView({ block: "start" });
+        });
+      }
     }
 
     const eduEl = document.getElementById("educationList");

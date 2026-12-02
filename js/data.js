@@ -19,13 +19,14 @@ window.SITE_DATA = {
       langBtn: "EN",
       langBtnAria: "Switch to English",
       themeBtnAria: "تبديل المظهر الفاتح والداكن",
+      skipLink: "تخطَّ إلى المحتوى",
       hero: {
         affiliation: "جامعة الطائف • قسم الهندسة الكهربائية (مجموعة هندسة الحاسب)",
         name: "د. تامر أحمد فراج",
         role: "أستاذ مشارك في هندسة الحاسب | عضو هيئة تدريس بجامعة الطائف",
         location: "الطائف، المملكة العربية السعودية",
         summary:
-          "أكاديمي في هندسة الحاسب ومطور برمجيات بخبرة تزيد عن 20 عاماً في التدريس الجامعي، أبحاث الذكاء الاصطناعي التطبيقي، وتطوير البرمجيات. عضو هيئة تدريس بجامعة الطائف منذ ديسمبر 2012، ومُرقّى لدرجة أستاذ مشارك في هندسة الحاسب من المجلس الأعلى للجامعات (مصر) في يونيو 2024.",
+          "أكاديمي في هندسة الحاسب ومطور برمجيات بخبرة تزيد عن 20 عاماً في التدريس الجامعي، أبحاث الذكاء الاصطناعي التطبيقي، وتطوير البرمجيات. عضو هيئة تدريس حالياً بجامعة الطائف، ومُرقّى لدرجة أستاذ مشارك في هندسة الحاسب من المجلس الأعلى للجامعات (مصر) في يونيو 2024.",
         ctaPublications: "الأبحاث العلمية",
         ctaContact: "تواصل معي",
         statsNote: "إحصائيات Google Scholar — نوفمبر 2026"
@@ -35,7 +36,7 @@ window.SITE_DATA = {
         title: "الملخص المهني والاهتمامات البحثية والكفاءات",
         summaryTitle: "الملخص المهني",
         summaryText:
-          "أكاديمي في هندسة الحاسب ومطور برمجيات بخبرة تتجاوز 20 عاماً في التدريس الجامعي، أبحاث الذكاء الاصطناعي التطبيقي، وتطوير البرمجيات. عضو هيئة تدريس بجامعة الطائف منذ ديسمبر 2012، ومُرقّى لدرجة أستاذ مشارك في هندسة الحاسب من المجلس الأعلى للجامعات (مصر) في يونيو 2024. تجمع أبحاثي بين التعلم العميق وخوارزميات التحسين فائقة الاستدلال (Metaheuristic Optimization) للتنبؤ بالأحمال الكهربائية، وتشخيص الأعطال، والتحسين الهندسي. نشرت أكثر من 30 بحثاً علمياً محكماً (598 استشهاداً، معامل تأثير h-index = 12 وفق Google Scholar في نوفمبر 2026)، وباحث رئيسي في ثلاثة مشاريع بحثية ممولة، ومساهم فاعل في الاعتماد الأكاديمي ABET وNCAAA.",
+          "تجمع أبحاثي بين التعلم العميق وخوارزميات التحسين فائقة الاستدلال (Metaheuristic Optimization) للتنبؤ بالأحمال الكهربائية، وتشخيص الأعطال، والتحسين الهندسي. نشرت أكثر من 30 بحثاً علمياً محكماً (598 استشهاداً، معامل تأثير h-index = 12 وفق Google Scholar في نوفمبر 2026)، وباحث رئيسي في ثلاثة مشاريع بحثية ممولة، ومساهم فاعل في الاعتماد الأكاديمي ABET وNCAAA.",
         interestsTitle: "الاهتمامات البحثية",
         languagesTitle: "اللغات",
         languagesText: "العربية (اللغة الأم) • الإنجليزية (إجادة مهنية متقدمة)"
@@ -46,7 +47,9 @@ window.SITE_DATA = {
         expTitle: "الخبرات الوظيفية",
         eduTitle: "المؤهلات العلمية",
         certTitle: "الشهادات المهنية",
-        verifyMicrosoft: "التحقق من سجل شهادات Microsoft"
+        verifyMicrosoft: "التحقق من سجل شهادات Microsoft",
+        showOlder: "عرض الخبرات السابقة",
+        hideOlder: "إخفاء الخبرات السابقة"
       },
       research: {
         eyebrow: "المنح البحثية والخدمة العلمية",
@@ -111,13 +114,14 @@ window.SITE_DATA = {
       langBtn: "عربي",
       langBtnAria: "التبديل إلى اللغة العربية",
       themeBtnAria: "Toggle light and dark theme",
+      skipLink: "Skip to content",
       hero: {
         affiliation: "Taif University • Department of Electrical Engineering (Computer Engineering Group)",
         name: "Dr. Tamer Ahmed Farrag",
         role: "Associate Professor of Computer Engineering | Faculty Member, Taif University",
         location: "Taif, Saudi Arabia",
         summary:
-          "Computer engineering academic and software developer with 20+ years of experience in university teaching, applied AI research, and software development. Faculty member at Taif University since December 2012; promoted to Associate Professor of Computer Engineering by the Supreme Council of Universities, Egypt, in June 2024.",
+          "Computer engineering academic and software developer with 20+ years of experience in university teaching, applied AI research, and software development. Currently a faculty member at Taif University; promoted to Associate Professor of Computer Engineering by the Supreme Council of Universities, Egypt, in June 2024.",
         ctaPublications: "View Publications",
         ctaContact: "Contact",
         statsNote: "Google Scholar metrics — Nov 2026"
@@ -127,7 +131,7 @@ window.SITE_DATA = {
         title: "Summary, Research Interests & Core Competencies",
         summaryTitle: "Professional Summary",
         summaryText:
-          "Computer engineering academic and software developer with 20+ years of experience in university teaching, applied AI research, and software development. Faculty member at Taif University since December 2012; promoted to Associate Professor of Computer Engineering by the Supreme Council of Universities, Egypt, in June 2024. Research combines deep learning with metaheuristic optimization for load forecasting, fault diagnosis, and engineering optimization. 30+ publications (598 citations, h-index 12, Google Scholar, Nov 2026), Principal Investigator on three funded projects, and active contributor to ABET and NCAAA accreditation.",
+          "My research combines deep learning with metaheuristic optimization for load forecasting, fault diagnosis, and engineering optimization. 30+ publications (598 citations, h-index 12, Google Scholar, Nov 2026), Principal Investigator on three funded projects, and active contributor to ABET and NCAAA accreditation.",
         interestsTitle: "Research Interests",
         languagesTitle: "Languages",
         languagesText: "Arabic (Native) • English (Professional Working Proficiency)"
@@ -138,7 +142,9 @@ window.SITE_DATA = {
         expTitle: "Professional Experience",
         eduTitle: "Education",
         certTitle: "Certifications",
-        verifyMicrosoft: "Verify Microsoft Transcript"
+        verifyMicrosoft: "Verify Microsoft Transcript",
+        showOlder: "Show earlier experience",
+        hideOlder: "Hide earlier experience"
       },
       research: {
         eyebrow: "Funded Research & Academic Service",
@@ -374,10 +380,10 @@ window.SITE_DATA = {
 
   experience: [
     {
-      periodAr: "ديسمبر 2012 – الحاضر",
-      periodEn: "Dec 2012 – Present",
-      roleAr: "أستاذ مساعد، جامعة الطائف",
-      roleEn: "Assistant Professor, Taif University",
+      periodAr: "حالياً",
+      periodEn: "Current",
+      roleAr: "أستاذ مشارك، جامعة الطائف",
+      roleEn: "Associate Professor, Taif University",
       orgAr: "قسم الهندسة الكهربائية (مجموعة هندسة الحاسب)، كلية الهندسة، الطائف، السعودية",
       orgEn: "Department of Electrical Engineering (Computer Engineering Group), College of Engineering, Taif, Saudi Arabia",
       bulletsAr: [
