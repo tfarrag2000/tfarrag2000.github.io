@@ -178,7 +178,7 @@ window.SITE_DATA = {
         eyebrow: "Independent Software",
         title: "My Apps & Software",
         subtitle:
-          "Practical web applications I designed and built for everyday readiness, clinics, and personal savings.",
+          "Practical web applications I designed and built for home emergency readiness and personal savings.",
         openBtn: "Open App"
       },
       contact: {
@@ -255,24 +255,6 @@ window.SITE_DATA = {
         tagline: "Home Emergency Readiness",
         description:
           "Offline-first readiness tracker for household water, food, backup power, and essential documents."
-      }
-    },
-    {
-      id: "mawaidy",
-      url: "https://mawaidy.tfarrag.com/",
-      displayUrl: "mawaidy.tfarrag.com",
-      icon: "https://mawaidy.tfarrag.com/app-icon.png",
-      ar: {
-        name: "مواعيدي (Mawaidy)",
-        tagline: "إدارة الحجوزات والطوابير للعيادات",
-        description:
-          "تنظيم حجوزات المواعيد وإدارة طوابير الانتظار في العيادات بسلاسة لتقليل أوقات الانتظار."
-      },
-      en: {
-        name: "Mawaidy (مواعيدي)",
-        tagline: "Clinic Appointments & Queues",
-        description:
-          "Streamlined clinic appointment scheduling and live queue management for smoother patient flow."
       }
     },
     {
